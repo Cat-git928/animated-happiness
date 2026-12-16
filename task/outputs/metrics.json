@@ -1,0 +1,380 @@
+{
+  "logistic": {
+    "loss": 0.1176,
+    "accuracy": 0.9556,
+    "error_count": 16,
+    "confusion_matrix": [
+      [
+        35,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        31,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        2,
+        1
+      ],
+      [
+        0,
+        0,
+        35,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        37,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        36,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        36,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        36,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        36,
+        0,
+        0
+      ],
+      [
+        0,
+        5,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        28,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        34
+      ]
+    ],
+    "misclassified_examples": [
+      {
+        "global_index": 1256,
+        "true_label": 1,
+        "predicted_label": 8,
+        "predicted_probability": 0.8478,
+        "top3": [
+          {
+            "label": 8,
+            "prob": 0.8478
+          },
+          {
+            "label": 6,
+            "prob": 0.0989
+          },
+          {
+            "label": 1,
+            "prob": 0.0482
+          }
+        ]
+      },
+      {
+        "global_index": 1553,
+        "true_label": 8,
+        "predicted_label": 1,
+        "predicted_probability": 0.974,
+        "top3": [
+          {
+            "label": 1,
+            "prob": 0.974
+          },
+          {
+            "label": 4,
+            "prob": 0.0132
+          },
+          {
+            "label": 8,
+            "prob": 0.0061
+          }
+        ]
+      },
+      {
+        "global_index": 930,
+        "true_label": 5,
+        "predicted_label": 9,
+        "predicted_probability": 0.345,
+        "top3": [
+          {
+            "label": 9,
+            "prob": 0.345
+          },
+          {
+            "label": 5,
+            "prob": 0.3393
+          },
+          {
+            "label": 3,
+            "prob": 0.3048
+          }
+        ]
+      }
+    ]
+  },
+  "mlp_selected": {
+    "loss": 0.0771,
+    "accuracy": 0.9806,
+    "error_count": 7,
+    "confusion_matrix": [
+      [
+        35,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        34,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        35,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        37,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        36,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        37,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        35,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        36,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        32,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        36
+      ]
+    ],
+    "misclassified_examples": [
+      {
+        "global_index": 1256,
+        "true_label": 1,
+        "predicted_label": 8,
+        "predicted_probability": 0.5489,
+        "top3": [
+          {
+            "label": 8,
+            "prob": 0.5489
+          },
+          {
+            "label": 1,
+            "prob": 0.2874
+          },
+          {
+            "label": 6,
+            "prob": 0.1562
+          }
+        ]
+      },
+      {
+        "global_index": 492,
+        "true_label": 6,
+        "predicted_label": 8,
+        "predicted_probability": 0.4658,
+        "top3": [
+          {
+            "label": 8,
+            "prob": 0.4658
+          },
+          {
+            "label": 6,
+            "prob": 0.29
+          },
+          {
+            "label": 0,
+            "prob": 0.2082
+          }
+        ]
+      },
+      {
+        "global_index": 1553,
+        "true_label": 8,
+        "predicted_label": 1,
+        "predicted_probability": 0.9443,
+        "top3": [
+          {
+            "label": 1,
+            "prob": 0.9443
+          },
+          {
+            "label": 4,
+            "prob": 0.0382
+          },
+          {
+            "label": 8,
+            "prob": 0.0094
+          }
+        ]
+      }
+    ]
+  }
+}

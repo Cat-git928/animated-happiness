@@ -1,0 +1,7 @@
+{
+  "python": "3.13.12",
+  "numpy": "2.5.5",
+  "torch": "2.11.0+cu128",
+  "scikit-learn": "1.9.1",
+  "matplotlib": "3.10.8"
+}
